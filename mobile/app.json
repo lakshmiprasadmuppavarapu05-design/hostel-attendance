@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Hostel Attendance",
+    "slug": "hostel-attendance",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": { "package": "com.example.hostelattendance" },
+    "ios": { "bundleIdentifier": "com.example.hostelattendance" }
+  }
+}
